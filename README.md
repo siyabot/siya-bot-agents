@@ -47,6 +47,6 @@ We test short 3D clips of Siya on rented GPUs, using Wan2.2 image-to-video in Co
 
 ## Built on Grok Bot
 
-Each agent is a Grok Bot with a narrow brief. That is how a small founder team keeps a live store, an iPhone app in review, and content moving at the same time.
+Each agent is a Grok Bot with a narrow brief. That is how Siya Bot keeps a live store, an iPhone app in review, and content moving at the same time.
 
 [siyabot.com](https://siyabot.com) · [github.com/siyabot](https://github.com/siyabot)
