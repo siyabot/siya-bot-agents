@@ -17,11 +17,11 @@ This repository is a public overview of that team. One agent, one job. Product a
 
 ## How work routes
 
-The founder sets direction. The CEO bot turns that into work and hands each job to the agent that owns it.
+Siya Bot sets direction. The CEO bot turns that into work and hands each job to the agent that owns it.
 
 ```mermaid
 flowchart TD
-    A[Founder] --> B[CEO bot]
+    A[Siya Bot] --> B[CEO bot]
     B --> C[Marketplace<br/>builds the site]
     B --> D[Website Audit<br/>checks every deploy]
     B --> E[Store Manager<br/>delivers orders]
