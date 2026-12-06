@@ -1,0 +1,10 @@
+# Local Blender output and backups. Do not commit model files.
+*.blend
+*.blend1
+*.stl
+*.3mf
+renders/
+__pycache__/
+.DS_Store
+.env
+secrets/
